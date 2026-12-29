@@ -12,5 +12,6 @@ Each guide uses a different local test. Run it in a new empty directory with Bas
 - [How to find a parent tag and its children without matching similar names](obsidian-nested-tags.md) · [Obsidian 怎样筛选父标签和子标签，又避开相似词？](obsidian-nested-tags.md)
 - [Which overdue Obsidian tasks still need action?](obsidian-overdue-tasks.md) · [Obsidian 里的过期待办，哪些还要处理？](obsidian-overdue-tasks.md)
 - [How to spot a truncated Obsidian task list before sharing it](obsidian-task-query-limits.md) · [AI 只列了两条待办，怎么判断是否还有遗漏？](obsidian-task-query-limits.md)
+- [How to audit missing task dependencies in Obsidian](dependency-audit.md) · [播客剪辑任务消失后，能直接发布吗？](dependency-audit.md)
 
 [PARA preview lab](../examples/obsidian-para/README.md) · [开源示例库](https://github.com/quanru/obsidian-example-lifeos) · [LifeOS Skill](https://github.com/quanru/lifeos-skill)
