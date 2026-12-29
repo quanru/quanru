@@ -9,5 +9,8 @@ Each guide uses a different local test. Run it in a new empty directory with Bas
 - [How to tell whether a search hit is still an open task in Obsidian](obsidian-search-by-evidence.md) · [在 Obsidian 搜到关键词后，怎样判断事情还没做完？](obsidian-search-by-evidence.md)
 - [How to preview a PARA folder structure before importing Markdown notes](obsidian-import-inventory.md) · [导入 Markdown 前，如何先清点附件并预览 PARA 目录？](obsidian-import-inventory.md)
 - [How to save a literal backslash in an Obsidian code note](markdown-literal-backslashes.md) · [把代码片段追加到 Obsidian 时，怎样保留反斜杠？](markdown-literal-backslashes.md)
+- [How to find a parent tag and its children without matching similar names](obsidian-nested-tags.md) · [Obsidian 怎样筛选父标签和子标签，又避开相似词？](obsidian-nested-tags.md)
+- [Which overdue Obsidian tasks still need action?](obsidian-overdue-tasks.md) · [Obsidian 里的过期待办，哪些还要处理？](obsidian-overdue-tasks.md)
+- [How to spot a truncated Obsidian task list before sharing it](obsidian-task-query-limits.md) · [AI 只列了两条待办，怎么判断是否还有遗漏？](obsidian-task-query-limits.md)
 
 [PARA preview lab](../examples/obsidian-para/README.md) · [开源示例库](https://github.com/quanru/obsidian-example-lifeos) · [LifeOS Skill](https://github.com/quanru/lifeos-skill)
