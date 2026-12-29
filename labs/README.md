@@ -10,6 +10,15 @@
 | [阳台观察](garden-log.md) | 同一盆植物每周都拍照，怎么找出缺对照的记录？ |
 | [译名校对](translation-review.md) | 一个英文词有两种译法，怎样避免整篇误替换？ |
 
-Each download is a standalone Chinese practice vault with four sample notes, a Bases table and a Canvas. Tested on Linux with Obsidian 1.15.1. No community plugins required.
+## 用 Bases 筛选记录
+
+| 练习 | 查询技巧 | 要解决的问题 |
+| --- | --- | --- |
+| [活动名额](seat-gap.md) | 数字公式 | 四场工作坊，哪两场需要联系候补？ |
+| [展签出处](quote-source.md) | 检查属性是否存在 | 展签上有段引文，如何揪出没写出处的两张卡？ |
+| [观鸟标签](field-tags.md) | 父标签与子标签 | 搜「鸟」时怎样保留子标签，又排除鸟屋施工记录？ |
+| [字幕交接](subtitle-handoff.md) | 多条件筛选 | 哪些短片已经锁画，还在等字幕？ |
+
+Each download is a standalone Chinese practice vault with four sample notes, a Bases table and a Canvas. The first five exercises were tested on Linux with Obsidian 1.15.1. No community plugins required.
 
 [Obsidian LifeOS 示例库](https://github.com/quanru/obsidian-example-lifeos) · [可复制的 Markdown 模板](../templates/README.md)
