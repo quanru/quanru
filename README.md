@@ -3,3 +3,5 @@
 Chief Vibe Officer at [Midscene](https://midscenejs.com). Building tools for AI, automation, and everyday productivity.
 
 **[Explore my apps, open-source projects, and more → studio.lifeos.md](https://studio.lifeos.md/)**
+
+[Obsidian PARA lab](https://github.com/quanru/quanru/tree/main/examples/obsidian-para/) · Check backlinks and filename conflicts before moving Markdown notes. [中文练习](https://github.com/quanru/quanru/blob/main/examples/obsidian-para/README.zh-CN.md)
