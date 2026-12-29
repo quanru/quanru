@@ -7,3 +7,5 @@ Chief Vibe Officer at [Midscene](https://midscenejs.com). Building tools for AI,
 [Obsidian PARA lab](https://github.com/quanru/quanru/tree/main/examples/obsidian-para/) · Check backlinks and filename conflicts before moving Markdown notes. [中文练习](https://github.com/quanru/quanru/blob/main/examples/obsidian-para/README.zh-CN.md)
 
 [Obsidian LifeOS field guides](https://github.com/quanru/quanru/tree/main/guides) · Reproduce common Markdown and task automation problems in a scratch folder. 中英双语。
+
+[Obsidian LifeOS 中文模板](https://github.com/quanru/quanru/tree/main/templates) · 项目启动、阅读、访谈、交接、复盘等八份 Markdown 模板。
