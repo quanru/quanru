@@ -1,0 +1,2 @@
+- [ ] Q417 Send quote (Thu)
+- [ ] Q4170 Call supplier
